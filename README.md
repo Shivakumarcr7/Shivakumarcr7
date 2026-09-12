@@ -1,603 +1,616 @@
 <div align="center">
 
-
 <img src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif" width="900">
 
-# 👨‍💻 Ali Heydari
+# 🤖 Shivakumar Gouda S Patil
 
-**Full-Stack Software Engineer & AI Systems Builder** | Python · Node.js · .NET/Blazor · FastAPI · Edge AI · Agentic Systems
+### AI/ML Engineer • Computer Vision • Robotics • IoT
 
-<a href="https://github.com/Ali-hey-0">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=9333EA&center=true&vCenter=true&width=650&lines=Engineering+deterministic+systems+around+LLMs;Edge+AI+%26+Audio%2FSpeech+ML+pipelines;Rust+for+high-performance+systems;Security-first+engineering+practices;Always+shipping%2C+always+learning" alt="Typing SVG" />
-</a>
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliheydari1381doc@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ali-hey-0)
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=9333EA&center=true&vCenter=true&width=750&lines=Building+AI+systems+that+can+see%2C+think%2C+and+act;Computer+Vision+%7C+Robotics+%7C+Edge+AI;Turning+real-world+problems+into+intelligent+systems;AI+%2B+IoT+%2B+Robotics+%3D+My+Natural+Habitat;Always+Building.+Always+Learning.+Always+Experimenting." alt="Typing SVG" />
 
 <br>
 
-![Freelance](https://img.shields.io/badge/💼_Freelance-Available-success?style=for-the-badge&labelColor=006400)
-![Collaborations](https://img.shields.io/badge/🤝_Collaborations-Open-FF8C00?style=for-the-badge&labelColor=8B4000)
-![Full Time](https://img.shields.io/badge/👨‍💻_Full_Time-Seeking-4169E1?style=for-the-badge&labelColor=00008B)
-![Remote](https://img.shields.io/badge/🌍_Remote-Preferred-9370DB?style=for-the-badge&labelColor=4B0082)
-![Mentoring](https://img.shields.io/badge/📚_Mentoring-Active-DC143C?style=for-the-badge&labelColor=8B0000)
-
-</div>
-
----
-
-<div align="center">
-
-### 🧭 Quick Navigation
-
-[📊 Stats](#-github-stats) · [👋 About](#-about-me) · [🛠️ Tech Stack](#️-tech-stack) · [🚀 Projects](#-featured-projects) · [🎓 Deep-Dive Labs](#-deep-dive-technical-labs) · [🛡️ Security & CTF](#-security-research--ctf) · [📖 Learning Library](#-learning-resources--inspiration) · [🗺️ Roadmap](#️-2026-roadmap) · [🎨 Approach](#-unique-approach)
-
-</div>
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=GitHub%20Stats&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Ali-hey-0&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://streak-stats.demolab.com/?user=Ali-hey-0&theme=tokyonight&hide_border=true" width="48%" />
+[![GitHub](https://img.shields.io/badge/GitHub-Shivakumarcr7-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Shivakumarcr7)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/)
+[![Gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:patilshivakumarcr7@gmail.com)
 
 <br>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-hey-0&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ali-hey-0&theme=tokyo-night&hide_border=true" width="48%" />
-
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ali-hey-0&theme=tokyonight&no-frame=true&row=1&column=7" width="95%" />
-
-</div>
-
----
-
-## ⭐ Repository Stars
-
-<div align="center">
-
-<img src="https://img.shields.io/github/stars/Ali-hey-0?label=Total%20Stars&style=for-the-badge&color=FFD700&labelColor=FFA500" />
+![AI/ML](https://img.shields.io/badge/🧠_AI%2FML-Focused-9333EA?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/👁️_Computer_Vision-Builder-4169E1?style=for-the-badge)
+![Robotics](https://img.shields.io/badge/🤖_Robotics-Engineer-FF8C00?style=for-the-badge)
+![IoT](https://img.shields.io/badge/🔌_IoT-Developer-00897B?style=for-the-badge)
 
 </div>
 
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,20,24&height=70&section=header&text=About%20Me&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+
+### 🧭 Navigation
+
+[📊 Stats](#-github-stats) ·
+[👋 About](#-about-me) ·
+[🧠 AI/ML](#-ai--machine-learning) ·
+[🤖 Robotics](#-robotics--iot) ·
+[🚀 Projects](#-featured-projects) ·
+[🏆 Achievements](#-achievements) ·
+[🛠️ Stack](#️-tech-stack) ·
+[🗺️ Roadmap](#️-what-im-building-next)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=70&section=header&text=Who%20Am%20I%3F&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+
 </div>
 
 ## 👋 About Me
 
-```typescript
-const ali: Developer = {
-  name:     "Ali Heydari",
-  role:     "Full-Stack Software Engineer & AI Systems Builder",
-  location: "🌍 Earth  ·  Open to Remote",
+```python
+class Shivakumar:
 
-  focus: [
-    "🧠 Engineering deterministic runtimes around non-deterministic LLMs",
-    "🎙️ Audio/Speech AI — ASR, TTS, and full voice pipelines",
-    "🥽 AI image-to-3D pipelines for web AR commerce",
-    "🦀 Rust for high-performance systems",
-    "🔐 Security-first engineering & applied cryptography",
-  ],
+    name = "Shivakumar Gouda S Patil"
+    role = "AI/ML Engineer | Robotics & IoT Developer"
 
-  stack: {
-    languages: ["JavaScript", "Python", "C#", "Go", "Rust", "PHP"],
-    backend:   ["Node.js/Express", "FastAPI", "Blazor", ".NET MAUI"],
-    database:  ["PostgreSQL", "MongoDB", "MySQL", "SQLite", "Prisma"],
-    ai_ml:     ["PyTorch", "TensorFlow", "OpenCV", "YOLOv8", "Hugging Face", "Whisper/Wav2Vec2"],
-    devOps:    ["Docker", "GitHub Actions", "Linux"],
-    security:  ["OWASP", "Applied Cryptography", "Network Security", "Recon Tooling"],
-  },
+    education = {
+        "degree": "B.E. Artificial Intelligence & Machine Learning",
+        "college": "PES College of Engineering, Mandya"
+    }
 
-  learning:  ["Rust Systems Programming", "Distributed Agentic Systems", "Web3"],
-  principle: "Simple · Tested · Secure · Always improving",
-};
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Computer Vision",
+        "Robotics",
+        "IoT",
+        "Edge AI",
+        "Agentic AI",
+        "Embedded Systems"
+    ]
+
+    mission = """
+    Build intelligent systems that don't just predict —
+    they perceive the world, make decisions and take action.
+    """
+
+    philosophy = "Build → Break → Learn → Improve → Repeat"
 ```
 
-<div align="center">
+### 🧠 What I Love Building
 
-```bash
-npx ali-hey-0  # Coming soon: CLI tool to showcase my work!
-```
+I'm fascinated by the intersection of **AI and the physical world**.
 
-</div>
+I don't want AI to exist only inside a notebook.
+
+I want to build systems where:
+
+**👁️ Sensors see → 🧠 AI understands → ⚡ System decides → 🤖 Machine acts**
+
+That means experimenting with:
+
+* 👁️ Computer Vision
+* 🤖 Autonomous & semi-autonomous robots
+* 🧠 AI/ML models
+* 📷 YOLO & real-time object detection
+* ✋ Gesture recognition
+* 🙂 Facial analysis
+* 🔊 Voice & conversational AI
+* 🔌 ESP32 / Arduino / IoT
+* ⚡ Edge AI
+* 🧩 Agentic AI systems
 
 ---
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=Tech%20Stack&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
-
-## 🛠️ Tech Stack
+# 📊 GitHub Stats
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,js,go,rust,cs,react,nodejs,fastapi,dotnet,postgres,mongodb,docker,linux,pytorch,tensorflow&theme=dark&perline=8" />
-</a>
+<img src="https://nirzak-streak-stats.vercel.app/?user=Shivakumarcr7&theme=shadow_blue&hide_border=false" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=Shivakumarcr7&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true" width="48%" />
 
 <br><br>
 
-**Languages**
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivakumarcr7&theme=shadow_blue&hide_border=false&layout=compact" width="48%" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-**Frameworks & Backend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**Databases & DevOps**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**AI / ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivakumarcr7&theme=tokyo-night&hide_border=true" width="48%" />
 
 </div>
 
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=24,25,6&height=70&section=header&text=Featured%20Projects&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
 
-## 🚀 Featured Projects
-
-<!-- ─────────────────────────────────────────────────────────────────
-     HOW TO ADD A PROJECT:
-     Copy any row from the relevant table below, fill in:
-       - Name (bold, with emoji)
-       - One-line description
-       - Tech badges  →  ![Name](https://img.shields.io/badge/-Name-HEX?style=flat-square&logo=LOGO&logoColor=white)
-       - Live Demo    →  [Visit](URL)  or  —
-       - Source Code  →  [Repo](URL)  or  🔒 Private
-     Keep one row per project. Column order must match the header.
-───────────────────────────────────────────────────────────────── -->
-
-### ⭐ Flagship: AI-Powered AR Commerce Pipeline
-
-**ARCore** — *Photo-to-AR, in one pipeline.*
-
-An end-to-end system that turns product photos (or a short video) into scale-accurate, AR-ready 3D assets — a customer scans a QR code and sees the *actual-size* piece of furniture in their own room, no app install required.
-
-- 🎯 **Multi-provider 3D generation with automatic failover** — Tripo3D → Meshy → Hugging Face → local fallback, with every fallback transparently flagged in the output manifest rather than silently faked
-- 📐 **Metric-accurate scale calibration** — operator-supplied dimensions are baked directly into the glTF scene graph with automated QA (±5% tolerance), so a 220 cm sofa renders as an actual 220 cm sofa
-- 🎨 **Live material & color customization**, re-baked into a fresh GLB/USDZ before every AR hand-off
-- 📱 **Cross-platform AR delivery** — WebXR/Scene Viewer on Android, Quick Look/USDZ on iOS, 360° fallback on incompatible devices
-- ⚙️ **Async job pipeline** — FastAPI background jobs with poll-based status, so uploads never block on slow upstream AI providers
-
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Blender](https://img.shields.io/badge/-Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-
-**Engineering rigor:** 150+ backend tests and 50+ frontend tests passing in CI, strict TypeScript compilation, containerized deployment.
-
-> 🔒 Private client engagement — repository not public.
-
-### 🌐 Web & Full-Stack
-
-| Project | Description | Tech | Live Demo | Source |
-|---|---|---|---|---|
-| 📝 **Personal Blog** | Technical journey, project write-ups, and ideas. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | [Visit](https://abedini.me/fa/) | [Repo](https://github.com/Ali-hey-0/blog) |
-| 🏭 **Arka Industrial** | Industrial e-commerce platform — staging, moving to production soon. | ![Web](https://img.shields.io/badge/-Web_App-FF5722?style=flat-square) | [Staging](https://arka-industrial.com) | [Repo](https://github.com/Ali-hey-0/arka-industrial) |
-| 🌌 **Simulation** | Interactive 3D visualization of the universe across 65 orders of magnitude — quantum (10⁻³⁵) to cosmic (10⁺³⁰) — with real-time physics. | ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=three.js&logoColor=white) | [Visit](https://github.com/Ali-hey-0/Simulation) | [Repo](https://github.com/Ali-hey-0/Simulation) |
-| 🏫 **EduPortal** | School management website with PHP and MySQL. | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/EduPortal) |
-
-### 🖥️ Desktop & Mobile (.NET)
-
-| Project | Description | Tech | Live Demo | Source |
-|---|---|---|---|---|
-| 💼 **AdvanceAccounting** | Windows desktop accounting application for business bookkeeping and finances. | ![Blazor](https://img.shields.io/badge/-Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/AdvanceAccounting) |
-| ⚖️ **BLE Weight Terminal** | .NET MAUI app — connects to an HC-08/HM-10 BLE sensor and streams live weight readings with auto-reconnect and CSV logging. | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/BLE-Weight-Terminal) |
-
-### 🤖 AI / ML & Edge AI
-
-| Project | Description | Tech | Live Demo | Source |
-|---|---|---|---|---|
-| ♻️ **Yolo8n Edge Benchmark** | YOLOv8n evaluation framework for waste-sorting on a Rockchip NPU — covers latency, model size, thermal robustness, and per-class metrics. Ships `.pt` + `.onnx` + `.npu` | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/Yolo8n_AI_doc) |
-| 🌦️ **forecast-fusion** | Multivariate weather forecasting with Transformers + FastAPI — real-time predictions and interactive visualization. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | [Visit](https://forecast-fusion.vercel.app) | [Repo](https://github.com/Ali-hey-0/forecast-fusion) |
-| 🩻 **Chest X-Ray Classifier** | Deep learning web app classifying chest X-rays (COVID-19 / Normal / Pneumonia) with Grad-CAM visualization. | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) | [Visit](https://chest-xray-classifier.vercel.app) | [Repo](https://github.com/Ali-hey-0/chest-xray-classifier) |
-
-### 🖥️ Developer Tooling (Codex)
-
-| Project | Description | Tech | Live Demo | Source |
-|---|---|---|---|---|
-| 🔬 **Aion** | Research platform investigating multi-profile isolation for OpenAI Codex Desktop — Tauri + Rust + React app with an extensive, honestly-documented reverse-engineering log. | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) | — | [Repo](https://github.com/Ali-hey-0/Aion) |
-| ⚡ **Codex-Account-Selector** | Zero-dependency Windows batch file that launches multiple fully-isolated Codex instances side by side. | ![Batch](https://img.shields.io/badge/-Batch-4D4D4D?style=flat-square&logo=windows-terminal&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/Codex-Account-Selector) |
-
-### 🔧 Tools & Utilities
-
-| Project | Description | Tech | Live Demo | Source |
-|---|---|---|---|---|
-| 📡 **RSS Aggregator** | Full REST API for aggregating RSS feeds — register sources, follow, consume posts. Go + PostgreSQL + Docker. | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/RSS-Aggregator) |
-| 🔍 **BarcodeScannerAPI** | Node.js barcode scanning service — robust processing and easy integration for any app needing barcode recognition. | ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/BarcodeScannerAPI) |
-| 🔐 **CryptoVault Pro** | File encryption/decryption shipped as both a Python GUI app and a low-level x86-64 Assembly implementation. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Assembly](https://img.shields.io/badge/-Assembly-525252?style=flat-square&logo=assembly&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/CryptoVault-Pro) |
-| 🔲 **QRception** | Fast QR code generator in C. | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/QRception) |
-| 🌐 **WebPulse** | Real-time web performance monitoring and analytics dashboard. | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Visit](https://webpulse-monitor.vercel.app) | [Repo](https://github.com/Ali-hey-0/WebPulse) |
-| 🔑 **Cryptography Organization** | Centralized reference implementation for symmetric/asymmetric crypto, hashing, digital signatures, and key derivation — with security-best-practices docs. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | [Repo](https://github.com/Ali-hey-0/Cryptography-organization) |
-
-<div align="center">
-
-<a href="https://github.com/Ali-hey-0/Simulation">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Ali-hey-0&repo=Simulation&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-<a href="https://github.com/Ali-hey-0/ai-runtime-lab">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Ali-hey-0&repo=ai-runtime-lab&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-<a href="https://github.com/Ali-hey-0/audio-ai-field-guide">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Ali-hey-0&repo=audio-ai-field-guide&theme=tokyonight&hide_border=true" width="48%" />
-</a>
-<a href="https://github.com/Ali-hey-0/forecast-fusion">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Ali-hey-0&repo=forecast-fusion&theme=tokyonight&hide_border=true" width="48%" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=20,24,25&height=70&section=header&text=AI%20%26%20Machine%20Learning&fontSize=27&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 
 </div>
 
----
+# 🧠 AI & Machine Learning
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=25,6,11&height=70&section=header&text=Deep-Dive%20Technical%20Labs&fontSize=26&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
+My primary playground.
 
-## 🎓 Deep-Dive Technical Labs
+I'm particularly interested in AI systems that interact with **real-world environments** rather than only static datasets.
 
-> Two long-form, systems-thinking reference repositories — each is a structured curriculum with runnable code, not a tutorial transcript. Built to teach transferable mental models rather than framework-specific tricks.
+### 🔥 Areas I'm Exploring
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Area                | What I'm Building                                  |
+| ------------------- | -------------------------------------------------- |
+| 👁️ Computer Vision | Object detection, tracking & visual understanding  |
+| 🎯 YOLO             | Real-time detection systems                        |
+| 🙂 Facial AI        | Expression, landmark & facial analysis             |
+| ✋ MediaPipe         | Gesture & human interaction systems                |
+| 🧠 Deep Learning    | Neural networks & model experimentation            |
+| ⚡ Edge AI           | Running intelligent models on constrained hardware |
+| 🤖 Agentic AI       | AI systems that perceive, decide and act           |
+| 🔊 Voice AI         | Speech-driven intelligent systems                  |
 
-### 🧠 [AI Runtime Lab](https://github.com/Ali-hey-0/ai-runtime-lab)
+### Current AI Toolkit
 
-**Engineering deterministic systems around non-deterministic models.**
+```text
+Computer Vision
+      │
+      ├── OpenCV
+      ├── YOLO
+      ├── MediaPipe
+      └── Face Analysis
 
-A 14-phase (of 17) systems-engineering curriculum answering one question: *how do you build reliable, auditable, production-grade software on top of a component that is fundamentally probabilistic?*
+Machine Learning
+      │
+      ├── PyTorch
+      ├── TensorFlow
+      ├── Scikit-Learn
+      └── NumPy / Pandas
 
-**Covers:** FSM & state control · durable execution & crash recovery · retry/idempotency · DAG-based parallel workflows · agent runtimes · model routing · edge inference & quantization · RAG · memory systems · multi-agent orchestration · prompt-injection defense & sandboxing · full-system observability.
-
-![Phases](https://img.shields.io/badge/Phases-14%2F17-blue?style=flat-square)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-orange?style=flat-square)
-
-**[→ Explore the repo](https://github.com/Ali-hey-0/ai-runtime-lab)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🎙️ [Audio AI Field Guide](https://github.com/Ali-hey-0/audio-ai-field-guide)
-
-**From raw waveform to production voice systems.**
-
-A complete, mental-model-first reference spanning the entire audio ML stack: datasets → preprocessing → Transformer architectures → ASR → audio classification → TTS → full voice-system pipelines (voice assistants, meeting transcription, speech-to-speech translation).
-
-**Covers:** CTC vs. Seq2Seq architectures · Whisper/Wav2Vec2 internals · fine-tuning ASR & TTS · Speaker Diarization & VAD · evaluation metrics (WER, MOS) · a 30+ term glossary.
-
-![HuggingFace](https://img.shields.io/badge/🤗-Audio_Course-FFD21E?style=flat-square)
-![Topics](https://img.shields.io/badge/-ASR_|_TTS_|_Transformers-orange?style=flat-square)
-![Language](https://img.shields.io/badge/lang-EN_|_فا-brightgreen?style=flat-square)
-
-**[→ Explore the repo](https://github.com/Ali-hey-0/audio-ai-field-guide)**
-
-</td>
-</tr>
-</table>
-
-### 💡 What I'm Building
-
-```mermaid
-graph TB
-    A[💻 Current Projects] --> B[AI & Machine Learning]
-    A --> C[Web Development]
-    A --> D[Cybersecurity]
-    A --> E[Systems Programming]
-
-    B --> B1[🤖 Agentic AI Runtime]
-    B --> B2[🎙️ Audio / Speech ML]
-    B --> B3[📊 Data Analytics]
-    B --> B4[🥽 AI Image-to-3D / AR Pipelines]
-
-    C --> C1[⚛️ React Apps]
-    C --> C2[🚀 Next.js Sites]
-    C --> C3[🎨 UI/UX Design]
-
-    D --> D1[🔐 Applied Cryptography]
-    D --> D2[🛡️ Defensive Recon & CTF]
-    D --> D3[🔍 Threat Analysis]
-
-    E --> E1[🦀 Rust Systems]
-    E --> E2[⚡ High-Performance APIs]
-
-    style A fill:#9333EA,color:#fff
-    style B fill:#FF6B6B,color:#fff
-    style C fill:#4ECDC4,color:#fff
-    style D fill:#FFD93D,color:#000
-    style E fill:#1A1B27,color:#fff
+Generative / Agentic AI
+      │
+      ├── LLM APIs
+      ├── AI Agents
+      ├── RAG
+      └── AI + IoT workflows
 ```
 
 ---
 
 <div align="center">
 
-## 🌟 Skills & Interests
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=24,25,6&height=70&section=header&text=Robotics%20%26%20IoT&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
 
 </div>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🎯 Currently Focused On</h3>
-      - 🔭 Building <strong>agentic AI runtimes</strong><br>
-      - 🎙️ Deepening <strong>Audio/Speech ML</strong><br>
-      - 🌱 Mastering <strong>Advanced ML & Deep Learning</strong><br>
-      - 👯 Open to <strong>Open Source contributions</strong><br>
-      - 🤝 Seeking <strong>collaboration opportunities</strong><br>
-      - 🚀 Exploring <strong>Cloud Architecture & DevOps</strong><br>
-      - 🔐 Learning <strong>Advanced Cybersecurity</strong>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎨 Beyond Tech</h3>
-      - 🌍 <strong>Geography</strong> - Exploring world cultures<br>
-      - 🧬 <strong>Biology</strong> - Understanding life sciences<br>
-      - ⚗️ <strong>Chemistry</strong> - Molecular interactions<br>
-      - ⚽ <strong>Football</strong> - Strategy & analytics<br>
-      - 📺 <strong>TV Series</strong> - Storytelling art<br>
-      - 💊 <strong>Pharmacy</strong> - Medical innovations<br>
-      - 🧠 <strong>Neuroscience</strong> - Brain functions
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎓 Always Learning</h3>
-      - 📚 Reading technical books<br>
-      - 🎯 Taking online courses<br>
-      - 🏗️ Building side projects<br>
-      - 🤝 Contributing to open source<br>
-      - 📝 Writing technical blogs<br>
-      - 🎤 Sharing knowledge<br>
-      - 🌱 Growing every day
-    </td>
-  </tr>
-</table>
+# 🤖 Robotics & IoT
 
-<div align="center">
-  <em>*These diverse interests fuel my creativity and bring unique perspectives to problem-solving!*</em>
-</div>
+This is where software meets the physical world.
+
+### ⚙️ My approach
+
+```text
+Sensors
+   ↓
+Data
+   ↓
+Computer Vision / ML
+   ↓
+Decision Making
+   ↓
+Microcontroller
+   ↓
+Actuator
+   ↓
+Real-World Action
+```
+
+### 🔌 Hardware I Work With
+
+* Arduino
+* ESP32
+* NodeMCU
+* Raspberry Pi
+* IoT sensors
+* Cameras
+* Motors & servos
+* Embedded systems
+* Wireless communication
+
+### 🤖 Robotics Interests
+
+* Autonomous robots
+* Gesture-controlled robots
+* Surveillance robots
+* Human-machine interaction
+* AI-powered robotics
+* Computer vision for robots
+* Edge AI robotics
 
 ---
 
-<details>
-<summary><h2 style="display:inline;">🛡️ Security Research & CTF</h2></summary>
+# 🚀 Featured Projects
 
-> Defensive-security and CTF-style learning — training labs, wargame walkthroughs, reconnaissance tooling, and a structured exploitation-curriculum roadmap. No attack tooling, no unauthorized-access content.
+## 🛰️ MAITRI — AI for Astronauts
 
-| Project | Description | Link |
-|---|---|---|
-| 🛡️ **owasp** | OWASP-based security training & penetration-testing lab. | [Repo](https://github.com/Ali-hey-0/owasp) |
-| 💣 **nightmare-exploit-roadmap** | Structured binary-exploitation curriculum: stack, heap, mitigations, ROP, automated exploitation. | [Repo](https://github.com/Ali-hey-0/nightmare-exploit-roadmap) |
-| 🔑 **NatasPasswordCracker** | Walkthrough/solver for the Natas web-security wargame (OverTheWire). | [Repo](https://github.com/Ali-hey-0/NatasPasswordCracker) |
-| 🧩 **recon-modular** | Modular reconnaissance framework for authorized security assessments — educational use only. | [Repo](https://github.com/Ali-hey-0/recon-modular) |
+### *An offline Edge-AI companion for astronaut mental wellbeing.*
 
-</details>
+An AI system designed around the idea of providing astronauts with an intelligent companion even when internet connectivity is unavailable.
 
-<details>
-<summary><h2 style="display:inline;">📖 Learning Resources & Inspiration</h2></summary>
+**Core concepts:**
 
-> Repositories imported from other authors to study, reference, or build on — not original work, kept here as a personal library.
+* 🧠 Mental-wellbeing analysis
+* 🙂 Facial cues
+* 🔊 Voice interaction
+* 💤 Sleep/activity context
+* ❤️ Physiological data integration
+* 🤖 Offline Edge AI
+* 🛰️ Space-oriented human-AI interaction
 
-| Resource | Original Author | What it's for | Link |
-|---|---|---|---|
-| LLMs-from-scratch | [rasbt](https://github.com/rasbt) | Implementing a ChatGPT-like LLM in PyTorch from scratch. | [Repo](https://github.com/Ali-hey-0/LLMs-from-scratch) |
-| 🤗 datasets | [huggingface](https://github.com/huggingface) | Hub of ready-to-use datasets for AI models. | [Repo](https://github.com/Ali-hey-0/datasets) |
-| TensorTrade | [tensortrade-org](https://github.com/tensortrade-org) | RL framework for training algorithmic trading agents. | [Repo](https://github.com/Ali-hey-0/TensorTrade-with-Reinforcement-Learn) |
-| heroui | [heroui-inc](https://github.com/heroui-inc) | Modern React UI library (formerly NextUI). | [Repo](https://github.com/Ali-hey-0/heroui) |
-| awesome-llm-apps | [Shubhamsaboo](https://github.com/Shubhamsaboo) | Collection of LLM apps with AI Agents and RAG. | [Repo](https://github.com/Ali-hey-0/awesome-llm-apps) |
-| Awesome-Hacking | [Hack-with-Github](https://github.com/Hack-with-Github) | Curated lists for hackers, pentesters & security researchers. | [Repo](https://github.com/Ali-hey-0/Awesome-Hacking) |
-| awesome-courses | [prakhar1989](https://github.com/prakhar1989) | List of awesome university CS courses. | [Repo](https://github.com/Ali-hey-0/awesome-courses) |
-| awesome-interview-questions | [DopplerHQ](https://github.com/DopplerHQ) | Curated interview-question lists. | [Repo](https://github.com/Ali-hey-0/awesome-interview-questions) |
-| DALI | [NVIDIA](https://github.com/NVIDIA) | GPU-accelerated data-loading library for deep learning. | [Repo](https://github.com/Ali-hey-0/DALI) |
-| practical-tutorials | [jderazoa](https://github.com/jderazoa) | Curated list of project-based tutorials. | [Repo](https://github.com/Ali-hey-0/practical-tutorials-project-based-learning) |
-| Qiskit | [Qiskit](https://github.com/Qiskit) | Open-source SDK for quantum computing. | [Repo](https://github.com/Ali-hey-0/Qiskit) |
-| opencv | [opencv](https://github.com/opencv) | Open Source Computer Vision Library. | [Repo](https://github.com/Ali-hey-0/opencv) |
-| Models-Master | [tensorflow](https://github.com/tensorflow) | Models and examples built with TensorFlow. | [Repo](https://github.com/Ali-hey-0/Models-Master) |
-| deep-learning-with-pytorch | [mrdbourke](https://github.com/mrdbourke) | "Learn PyTorch for Deep Learning: Zero to Mastery" course materials. | [Repo](https://github.com/Ali-hey-0/deep-learning-with-pytorch) |
-| Freqtrade | [freqtrade](https://github.com/freqtrade) | Open-source crypto trading bot. | [Repo](https://github.com/Ali-hey-0/Freqtrade) |
-| Bullet-Physics-SDK | [bulletphysics](https://github.com/bulletphysics) | Real-time collision detection & physics simulation SDK. | [Repo](https://github.com/Ali-hey-0/Bullet-Physics-SDK) |
-| EvoSynth | [dongdongunique](https://github.com/dongdongunique) | Evolutionary-synthesis reference project. | [Repo](https://github.com/Ali-hey-0/EvoSynth) |
-
-</details>
+**Focus:** Edge AI • Computer Vision • Human-AI Interaction
 
 ---
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,20,25&height=70&section=header&text=2026%20Roadmap&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
-</div>
+## 🚦 Smart Traffic Management & Ambulance Priority System
 
-## 🗺️ 2026 Roadmap
+### *AI-powered intelligent traffic clearance for emergency vehicles.*
 
-```mermaid
-graph TB
-    A[🎯 2026 Focus Areas] --> B[🤖 AI & ML]
-    A --> C[🌐 Web Development]
-    A --> D[🔒 Cybersecurity]
-    A --> E[🦀 Systems Programming]
+A Computer Vision + IoT + Smart Infrastructure concept designed to reduce ambulance delays in congested roads.
 
-    B --> B1[Agentic AI Runtimes]
-    B --> B2[Audio / Speech ML]
-    B --> B3[Computer Vision / Edge AI]
+```text
+🚑 Ambulance detected
+        ↓
+📷 Computer Vision
+        ↓
+🧠 Traffic analysis
+        ↓
+📍 Route intelligence
+        ↓
+🚦 Intelligent signal control
+        ↓
+🟢 1000m → 500m → 50m priority clearance
+        ↓
+🏥 Faster hospital access
+```
 
-    D --> D1[CTF & Exploitation Study]
-    D --> D2[Applied Cryptography]
+**Technology direction:**
 
-    E --> E1[Rust CLI Tools]
-    E --> E2[WebAssembly]
+* YOLO / Computer Vision
+* IoT
+* Smart traffic signals
+* Route optimization
+* Edge AI
+* Intelligent decision systems
 
-    style A fill:#9333EA,stroke:#7C3AED,color:#fff
-    style B fill:#FF6B6B,stroke:#E63946,color:#fff
-    style C fill:#4ECDC4,stroke:#35A29F,color:#fff
-    style D fill:#FFD93D,stroke:#F4C430,color:#000
-    style E fill:#1A1B27,stroke:#000000,color:#fff
+**Goal:** Use AI not just to detect traffic — but to **coordinate the entire emergency response chain.**
+
+---
+
+## 🤖 Gesture-Controlled Robot
+
+### *Human gestures → Machine actions.*
+
+A real-time computer-vision system where hand gestures are translated into commands for a physical robot.
+
+```text
+Camera
+   ↓
+MediaPipe
+   ↓
+Hand Landmark Detection
+   ↓
+Gesture Classification
+   ↓
+Command
+   ↓
+NodeMCU
+   ↓
+🤖 Robot
+```
+
+**Stack:** Python • OpenCV • MediaPipe • NodeMCU • IoT
+
+---
+
+## 🪞 Emotion-Aware Smart Mirror
+
+### *A mirror that sees more than your reflection.*
+
+Computer vision + conversational AI + IoT automation.
+
+**Concept:**
+
+```text
+Face
+ ↓
+Facial Analysis
+ ↓
+AI Interpretation
+ ↓
+Voice Interaction
+ ↓
+Personalized Response
+ ↓
+IoT Actions
+```
+
+**Stack:** OpenCV • DeepFace • Gemini • IoT
+
+> ⚠️ Facial expressions can provide useful signals, but they should never be treated as a definitive measurement of someone's emotional or mental state.
+
+---
+
+## 🕷️ Multi-Legged Surveillance Robot
+
+### *Spider-inspired robotics for autonomous monitoring.*
+
+A multi-legged robotic platform exploring:
+
+* Autonomous movement
+* Surveillance
+* Obstacle awareness
+* Embedded control
+* Sensor integration
+* Computer vision
+
+The long-term goal is to combine **robotics + perception + AI decision-making**.
+
+---
+
+# 💡 Other Things I'm Exploring
+
+### 👁️ Computer Vision
+
+* Object detection
+* Object tracking
+* Facial landmarks
+* Gesture recognition
+* Human activity understanding
+* Vision-based automation
+
+### 🧠 Agentic AI
+
+I'm interested in moving beyond:
+
+> **Prompt → Response**
+
+towards:
+
+> **Observe → Understand → Decide → Act → Verify → Adapt**
+
+Especially when AI is connected to **robots, sensors, cameras and real-world systems.**
+
+### ⚡ Edge AI
+
+Running intelligence closer to where the data is generated.
+
+```text
+Camera / Sensor
+      ↓
+   Edge Device
+      ↓
+   AI Inference
+      ↓
+   Decision
+      ↓
+   Action
 ```
 
 ---
 
+# 🛠️ Tech Stack
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=11,24,20&height=70&section=header&text=Unique%20Approach&fontSize=28&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%" />
+
+### 👨‍💻 Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+
+### 👁️ Computer Vision & AI
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
+![YOLO](https://img.shields.io/badge/YOLO-111111?style=for-the-badge)
+
+### 📊 Data & ML
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
+
+### 🔌 IoT & Hardware
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge\&logo=raspberrypi\&logoColor=white)
+
+### ☁️ Development & Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge\&logo=github\&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+
 </div>
 
-## 🎨 Unique Approach
+---
 
-My interdisciplinary background directly shapes how I design systems:
+# 🏆 Achievements & Experiences
 
-| Domain | Applied to |
-|---|---|
-| 🧬 **Biology** | Biomimetic algorithms & evolutionary optimization |
-| ⚗️ **Chemistry** | Reaction-rate modeling for distributed systems & backpressure |
-| 🧠 **Neuroscience** | Brain-inspired neural architectures & attention mechanisms |
-| 📊 **Sports Analytics** | Data-driven decision frameworks & probabilistic modeling |
+### 🏛️ Smart India Hackathon
 
-**Shipped so far:**
+Worked on AI-driven problem solving through the SIH ecosystem and advanced through the SPOC-level selection process.
 
-![Blog](https://img.shields.io/badge/🌐_Blog-Live-success?style=flat-square)
-![API](https://img.shields.io/badge/⚡_Production_API-Shipped-success?style=flat-square)
-![Desktop](https://img.shields.io/badge/🖥️_Desktop_App-.NET_9-success?style=flat-square)
-![EdgeAI](https://img.shields.io/badge/🤖_Edge_AI_Model-Deployed-success?style=flat-square)
-![ARCommerce](https://img.shields.io/badge/🥽_AI_Image--to--AR_Pipeline-Delivered-success?style=flat-square)
-![RuntimeLab](https://img.shields.io/badge/🧠_AI_Runtime_Lab-14%2F17_Phases-success?style=flat-square)
-![Ecommerce](https://img.shields.io/badge/🏭_Industrial_Ecommerce-Staging-yellow?style=flat-square)
+### 🚀 MSME Innovation Project
+
+Working on an **AI-powered Smart Traffic Management & Ambulance Priority Clearance System** combining:
+
+**Computer Vision + IoT + Smart Roads + Intelligent Decision Making**
+
+### 💻 Hackathons & Technical Events
+
+* Hackathon participation
+* AI/ML projects
+* Robotics experimentation
+* IoT prototypes
+* Technical competitions
+* Engineering innovation projects
+
+### 🎤 Knowledge Sharing
+
+Interested in helping other students understand how AI tools can be used for:
+
+* Building projects
+* Research
+* Coding
+* Prototyping
+* Automation
+* Career development
+
+---
+
+# 🧩 My Engineering Philosophy
+
+I don't want to build another:
+
+> "Chatbot using an API."
+
+I want to build systems where AI has a **job to do.**
+
+```text
+             REAL WORLD
+                  │
+          ┌───────▼───────┐
+          │    SENSORS    │
+          └───────┬───────┘
+                  │
+          ┌───────▼───────┐
+          │   PERCEPTION  │
+          │   CV / AUDIO  │
+          └───────┬───────┘
+                  │
+          ┌───────▼───────┐
+          │  INTELLIGENCE │
+          │   ML / AGENT  │
+          └───────┬───────┘
+                  │
+          ┌───────▼───────┐
+          │    DECISION   │
+          └───────┬───────┘
+                  │
+          ┌───────▼───────┐
+          │     ACTION    │
+          │  ROBOT / IoT  │
+          └───────┬───────┘
+                  │
+          ┌───────▼───────┐
+          │  REAL WORLD   │
+          └───────────────┘
+```
+
+### My goal:
+
+**Build machines that can see, understand, decide and act.**
+
+---
+
+# 🗺️ What I'm Building Next
+
+```mermaid
+graph TD
+
+A[🤖 Intelligent Systems] --> B[🧠 AI / ML]
+A --> C[👁️ Computer Vision]
+A --> D[🔌 IoT]
+A --> E[🦾 Robotics]
+
+B --> B1[Agentic AI]
+B --> B2[Edge AI]
+B --> B3[Deep Learning]
+
+C --> C1[YOLO]
+C --> C2[MediaPipe]
+C --> C3[Real-Time Vision]
+
+D --> D1[ESP32]
+D --> D2[Smart Sensors]
+D --> D3[Connected Systems]
+
+E --> E1[Autonomous Robots]
+E --> E2[Human-Robot Interaction]
+E --> E3[AI Robotics]
+```
+
+---
+
+# 🔭 Long-Term Direction
+
+### AI × Robotics × Embedded Systems
+
+My long-term interest lies in building **intelligent physical systems**.
+
+Systems that can:
+
+👁️ **Perceive**
+
+→ 🧠 **Understand**
+
+→ 🎯 **Reason**
+
+→ ⚡ **Decide**
+
+→ 🤖 **Act**
+
+→ 🔄 **Learn**
+
+That's the intersection where I want to grow.
+
+---
+
+# 📚 Currently Learning
+
+* Advanced Computer Vision
+* Deep Learning
+* YOLO & object detection
+* Edge AI
+* Agentic AI
+* Robotics
+* Embedded AI
+* IoT systems
+* DSA & problem solving
+* AI system architecture
 
 ---
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Dev Quote" width="70%" />
+# 🤝 Let's Build Something Intelligent
+
+### AI • Robotics • Computer Vision • IoT • Edge AI
+
+**If it can see, sense, think or move — I'm interested. 🤖**
 
 <br>
 
-### 🌟 *"The best code is written with passion, refined with discipline, and shared with generosity."*
+[![GitHub](https://img.shields.io/badge/Explore_My_Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Shivakumarcr7)
 
-<br>
+[![Email](https://img.shields.io/badge/Let's_Connect-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:patilshivakumarcr7@gmail.com)
 
-### 🤝 Let's Build Something Together
+<br><br>
 
-[![Gmail](https://img.shields.io/badge/Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliheydari1381doc@gmail.com)
-[![GitHub](https://img.shields.io/badge/Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ali-hey-0)
+### 💭 *"Don't just build software. Build intelligence into the real world."*
 
 <br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,25&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=35&fontColor=fff&fontAlignY=75" />
 
-**⭐️ From [Ali-hey-0](https://github.com/Ali-hey-0) — Made with 💜 in Markdown**
+<br>
 
-<img src="https://komarev.com/ghpvc/?username=Ali-hey-0&label=Profile%20Views&color=9333EA&style=flat-square" />
+![Profile Views](https://komarev.com/ghpvc/?username=Shivakumarcr7\&label=Profile%20Views\&color=9333EA\&style=flat-square)
+
+**⭐ From Shivakumarcr7 — Built with 🤖 + 🧠 + ❤️**
 
 </div>
-
-🌟 Hi, I'm Shivakumar Gouda S Patil
-AI & IoT Engineer • Robotics Dev • CV Enthusiast
-
-I build machines that sense, think, and sometimes behave better than humans 🤖✨
-From gesture robots to emotion-aware systems — if it moves, detects, or automates, I’m probably building it.
-
-📍 Mysore, India
-📧 patilshivakumarcr7@gmail.com
-
-🔗 Connect With Me
-
-(I’m friendlier than my robots 😄)
-
-🧠 About Me
-
-⚙️ I make robots that listen to gestures, faces… and occasionally to me.
-
-🧠 I enjoy breaking things with AI and then fixing them with AI.
-
-🔌 If it has wires, sensors, or a microcontroller — I’m in.
-
-✨ Robotics + AI + IoT = my natural habitat.
-
-🎓 Education
-
-B.E – AIML
-PES College of Engineering, Mandya
-(2023 – Present, still surviving 😄)
-## 💻 Tech Stack:
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white) 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-
-![Vercel](https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=yellow)
-
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-![Adobe](https://img.shields.io/badge/adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white)
-
-![Git](https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-121011?style=for-the-badge&logo=github&logoColor=white)
-![Arduino](https://img.shields.io/badge/arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-🚀 Top Projects
-🛰 MAITRI – AI for Astronauts
-
-Emotion-aware assistant using face + voice cues.
-
-🤖 Gesture-Controlled Robot
-
-Real-time Mediapipe gestures controlling NodeMCU robot.
-
-🚦 Smart Traffic Management System
-
-Ambulance clearance: 1000m → 500m → 50m intelligent flow.
-
-🪞 Emotion-Aware Smart Mirror
-
-DeepFace + Gemini Voice + IoT automation.
-
-🕷 Multi-Legged Surveillance Robot
-
-Spider-style robot for autonomous patrolling.
-
-📊 GitHub Stats
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Shivakumarcr7&theme=shadow_blue&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api?username=Shivakumarcr7&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shivakumarcr7&theme=shadow_blue&hide_border=false&layout=compact)
-
-🧮 Visitors Count
-[![](https://visitcount.itsvg.in/api?id=Shivakumarcr7&icon=0&color=0)](https://visitcount.itsvg.in)
