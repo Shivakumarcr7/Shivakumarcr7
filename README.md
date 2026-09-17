@@ -79,7 +79,7 @@ class Shivakumar:
 
     philosophy = "Build → Break → Learn → Improve → Repeat"
 ```
-
+<img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif?utm_source=chatgpt.com" width="900">
 ### 🧠 What I Love Building
 
 I'm fascinated by the intersection of **AI and the physical world**.
